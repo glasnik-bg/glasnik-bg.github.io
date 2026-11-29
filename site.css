@@ -470,17 +470,17 @@ picture{display:block}
 /* "Coming soon" under the anonymity points */
 .soon-block{margin-top:44px}
 .soon-block .step{background:#FFFFFF;border-style:dashed;border-color:var(--line-2)}
-/* the three cards sit on a blue panel, as in the store header */
-.hs-stack{height:430px;border-radius:28px;overflow:hidden;
-  background:linear-gradient(135deg,#0548A8 0%,#063A8C 50%,#041A44 100%)}
-.hs-card{width:76%;border:0;box-shadow:0 26px 50px -22px rgba(0,8,32,.6)}
-.hs-card.c1{left:6%;top:34px}
-.hs-card.c2{left:19%;top:152px}
-.hs-card.c3{left:8%;top:272px}
-@media(max-width:760px){
-  .hs-stack{height:290px;border-radius:20px}
-  .hs-card{width:84%}
-  .hs-card.c1{left:5%;top:20px}
-  .hs-card.c2{left:11%;top:104px}
-  .hs-card.c3{left:6%;top:188px}
-}
+/* the three hero cards are blue, as in the store header */
+.hs-card{border:0;color:#FFFFFF;background:linear-gradient(135deg,#0969D0 0%,#0548A8 55%,#063A8C 100%);
+  box-shadow:0 26px 50px -22px rgba(5,40,110,.55)}
+.hs-card.c2{background:linear-gradient(135deg,#0548A8 0%,#063A8C 55%,#041A44 100%)}
+.hs-pill{background:rgba(255,255,255,.16);color:#FFFFFF}
+.hs-pill::before{background:#FFC7B8}
+.hs-meta{color:rgba(255,255,255,.75)}
+.hs-bar{background:rgba(255,255,255,.22)}
+.hs-poll{background:rgba(255,255,255,.12)}
+.hs-poll i{background:rgba(255,255,255,.32)}
+/* section names ("Anonymity and privacy", "What we do", ...) are the main labels: big and clear */
+.eyebrow{font-size:clamp(1.4rem,2.8vw,2rem);letter-spacing:1.4px;margin-bottom:12px}
+section.band .section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:700;letter-spacing:-.4px;color:var(--body)}
+.feature .kicker{font-size:.95rem;letter-spacing:1.2px}
