@@ -418,3 +418,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #0B4FB8;outline-offset:4p
 .screen.shots::after{display:none}
 .screen.shots img.scr{inset:0;padding:0;width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:760px){.hero{padding:16px 0 56px}.cover{border-radius:16px;margin-bottom:28px}}
+/* images never wider than their box, on any screen */
+img{max-width:100%;height:auto}
+picture{display:block}
