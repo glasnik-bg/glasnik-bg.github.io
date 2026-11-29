@@ -470,3 +470,17 @@ picture{display:block}
 /* "Coming soon" under the anonymity points */
 .soon-block{margin-top:44px}
 .soon-block .step{background:#FFFFFF;border-style:dashed;border-color:var(--line-2)}
+/* the three cards sit on a blue panel, as in the store header */
+.hs-stack{height:430px;border-radius:28px;overflow:hidden;
+  background:linear-gradient(135deg,#0548A8 0%,#063A8C 50%,#041A44 100%)}
+.hs-card{width:76%;border:0;box-shadow:0 26px 50px -22px rgba(0,8,32,.6)}
+.hs-card.c1{left:6%;top:34px}
+.hs-card.c2{left:19%;top:152px}
+.hs-card.c3{left:8%;top:272px}
+@media(max-width:760px){
+  .hs-stack{height:290px;border-radius:20px}
+  .hs-card{width:84%}
+  .hs-card.c1{left:5%;top:20px}
+  .hs-card.c2{left:11%;top:104px}
+  .hs-card.c3{left:6%;top:188px}
+}
