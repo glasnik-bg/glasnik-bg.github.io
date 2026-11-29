@@ -484,3 +484,53 @@ picture{display:block}
 .eyebrow{font-size:clamp(1.4rem,2.8vw,2rem);letter-spacing:1.4px;margin-bottom:12px}
 section.band .section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:700;letter-spacing:-.4px;color:var(--body)}
 .feature .kicker{font-size:.95rem;letter-spacing:1.2px}
+/* tighter spacing throughout */
+section.band{padding-top:clamp(2.5rem,4.5vw,4rem);padding-bottom:clamp(2.5rem,4.5vw,4rem)}
+.section-head{margin-bottom:26px}
+.section-head > p{margin-bottom:0}
+.eyebrow{margin-bottom:8px}
+h2{margin-bottom:10px}
+.hero{padding:24px 0 32px}
+.hs-slide{min-height:380px}
+.hs-brand{margin-bottom:16px}
+.hs-nav{margin-top:12px}
+.stats{margin:0 0 20px}
+.rules{gap:10px}
+.rules li{padding:14px 18px}
+.soon-block{margin-top:28px}
+.steps{gap:12px}
+.step{padding:20px}
+.tabs{margin-bottom:20px}
+.feature{gap:32px}
+.ticks{margin-top:14px}
+.ticks li{margin-bottom:8px}
+.demo{gap:36px}
+.demo-list{gap:6px}
+.demo-item{padding:14px 18px}
+.beta{gap:12px}
+.beta .card{padding:22px}
+dl.facts{margin:16px 0}
+.example-note{margin-top:10px}
+footer.site{padding:40px 0 28px;margin-top:0}
+.foot-grid{margin-bottom:24px;gap:28px}
+main.doc{padding:36px 24px 56px}
+main.doc h2{margin:26px 0 10px}
+main.doc hr{margin:24px 0}
+.page{padding:40px 24px 56px}
+hr{margin:28px 0}
+@media(max-width:760px){
+  section.band{padding-top:2.25rem;padding-bottom:2.25rem}
+  .hero{padding:16px 0 24px}
+  .hs-slide{min-height:0}
+}
+/* smaller screenshots, so the text beside them doesn't float in empty space */
+.feature.on{grid-template-columns:1.5fr 1fr;align-items:center}
+.shot img{max-width:220px;border-radius:24px}
+.phone{width:280px;border-radius:44px;padding:9px}
+.screen{border-radius:36px}
+.demo{grid-template-columns:1fr 300px}
+@media(max-width:960px){
+  .feature.on,.demo{grid-template-columns:1fr}
+  .shot img{max-width:200px}
+  .phone{width:250px}
+}
