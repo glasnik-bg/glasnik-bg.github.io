@@ -463,3 +463,10 @@ picture{display:block}
   .hs-card.c3{top:165px}
   .hs-card .hs-bar:nth-of-type(n+3){display:none}
 }
+/* privacy policy on one page */
+.glance{margin:26px 0 34px}
+.glance img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#FFFFFF}
+.glance figcaption{font-size:.86rem;color:var(--dim);margin-top:10px;text-align:center}
+/* "Coming soon" under the anonymity points */
+.soon-block{margin-top:44px}
+.soon-block .step{background:#FFFFFF;border-style:dashed;border-color:var(--line-2)}
