@@ -570,3 +570,5 @@ main.doc h3{font-size:1.05rem}
   .shot img{width:210px}
   .phone{width:226px}
 }
+/* the name next to the logo is the lowercase "glasnik" wordmark, as in the header */
+.hs-brand .hs-word{display:block;height:clamp(40px,6vw,70px);width:auto;border-radius:0}
