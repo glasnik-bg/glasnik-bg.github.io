@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Glasnik — the professional community for Bulgaria</title>
+<title>Glasnik · anonymous and private talk about work</title>
 <meta name="description" content="Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work and get honest answers. Nobody sees who you are.">
 <meta name="author" content="ГЛАСНИК ООД (GLASNIK LTD OOD)">
 <meta name="theme-color" content="#F2F6FC">
 <link rel="canonical" href="https://glasnik.bg/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glasnik">
-<meta property="og:title" content="Glasnik — the professional community for Bulgaria">
-<meta property="og:description" content="Talk about work with people who really work there. Nobody sees your name.">
+<meta property="og:title" content="Glasnik · anonymous and private talk about work">
+<meta property="og:description" content="The anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Nobody sees who you are.">
 <meta property="og:url" content="https://glasnik.bg/">
 <meta property="og:image" content="https://glasnik.bg/img/og.jpg">
 <link rel="preload" href="fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=20261129">
+<link rel="stylesheet" href="site.css?v=20261129c">
 </head>
 <body>
 
@@ -25,6 +25,7 @@
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Glasnik home"><img src="img/logo.png" alt="" width="34" height="34"><img class="word" src="img/wordmark.svg" alt="glasnik" height="24"></a>
     <nav class="site">
+      <a href="index.html#anonymity">Anonymity</a>
       <a href="index.html#what-we-do">What we do</a>
       <a href="index.html#app">The app</a>
       <a href="company.html">Company</a>
@@ -38,25 +39,99 @@
 <main>
 
   <!-- ============ HERO ============ -->
-  <section class="hero" id="home">
+  <section class="hero" id="home" aria-roledescription="carousel" aria-label="About Glasnik">
     <div class="wrap">
-      <picture>
-        <source media="(max-width:640px)" srcset="img/cover-mobile.jpg" width="1080" height="600">
-        <img class="cover" src="img/cover-1600.jpg" srcset="img/cover-1600.jpg 1600w, img/cover-2800.jpg 2800w" sizes="(max-width:1120px) calc(100vw - 48px), 1072px" width="1600" height="686" alt="Glasnik. Say what you really think. The anonymous knowledge-sharing network for professionals in Bulgaria and the EU.">
-      </picture>
-      <div class="hero-text">
-        <span class="eyebrow"><span class="dot"></span>Now on the App Store and Google Play</span>
-        <h1>Talk about work.<br><span class="grad">Without your name on it.</span></h1>
-        <p class="lead">Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work, about pay, teams, interviews and careers, and get <span class="hl">honest answers from people who know</span>. <span class="hl-o">Nobody sees who you are</span>.</p>
-        <div class="chips">
-          <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M23,12L20.56,9.22L20.9,5.54L17.29,4.72L15.4,1.54L12,3L8.6,1.54L6.71,4.72L3.1,5.53L3.44,9.21L1,12L3.44,14.78L3.1,18.47L6.71,19.29L8.6,22.47L12,21L15.4,22.46L17.29,19.28L20.9,18.46L20.56,14.78L23,12M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/></svg> Verified employers</span>
+      <div class="hs-track" tabindex="0">
+
+        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+          <div class="hs-cover">
+            <div>
+              <div class="hs-brand"><img src="img/logo.png" alt="" width="84" height="84"><span class="hs-name">Glasnik</span></div>
+              <p class="hs-line">Say what you <em>really</em> think.</p>
+              <p class="hs-sub">The anonymous knowledge-sharing network for professionals in Bulgaria and the EU.</p>
+            </div>
+            <div class="hs-stack" aria-hidden="true">
+              <div class="hs-card c1"><div class="hd"><span class="av2" style="background:#FFD3B8"></span><div><span class="hs-pill">Anonymous</span><div class="hs-meta">Software Engineer · 2h</div></div></div><div class="hs-bar" style="width:94%"></div><div class="hs-bar" style="width:82%"></div><div class="hs-bar" style="width:58%"></div></div>
+              <div class="hs-card c2"><div class="hd"><span class="av2" style="background:#C7E9D9"></span><div><span class="hs-pill">Question of the day</span><div class="hs-meta">Glasnik · today</div></div></div><div class="hs-bar" style="width:78%"></div><div class="hs-poll"><i style="width:64%"></i></div><div class="hs-poll"><i style="width:36%"></i></div></div>
+              <div class="hs-card c3"><div class="hd"><span class="av2" style="background:#DCD3FF"></span><div><span class="hs-pill">Anonymous</span><div class="hs-meta">Product Manager · in a guild</div></div></div><div class="hs-bar" style="width:90%"></div><div class="hs-bar" style="width:66%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+          <div class="hs-text">
+            <h1>Talk about work.<br><span class="grad">Without your name on it.</span></h1>
+            <p class="lead">Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work, about pay, teams, interviews and careers, and get <span class="hl">honest answers from people who know</span>. <span class="hl-o">Nobody sees who you are</span>.</p>
+            <div class="btns"><a class="btn" href="#anonymity">How we keep you anonymous</a><a class="btn ghost" href="#app">See the app <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></a></div>
+          </div>
+        </div>
+
+        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+          <div class="hs-text">
+            <span class="eyebrow">Now on the App Store and Google Play</span>
+            <p class="hs-line">Get Glasnik. It's free.</p>
+            <div class="btns" style="margin-bottom:28px">
+              <a class="btn" href="https://apps.apple.com/bg/app/glasnik/id6819084732"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg> App Store</a>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=bg.glasnik"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg> Google Play</a>
+            </div>
+            <div class="chips">
+          <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M23,12L20.56,9.22L20.9,5.54L17.29,4.72L15.4,1.54L12,3L8.6,1.54L6.71,4.72L3.1,5.53L3.44,9.21L1,12L3.44,14.78L3.1,18.47L6.71,19.29L8.6,22.47L12,21L15.4,22.46L17.29,19.28L20.9,18.46L20.56,14.78L23,12M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/></svg> No ads or trackers</span>
           <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg> No real names</span>
           <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,21C15.75,20 19,15.54 19,11.22V6.3L12,3.18L5,6.3V11.22C5,15.54 8.25,20 12,21M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9"/></svg> Runs in the EU</span>
         </div>
-        <div class="btns">
-          <a class="btn" href="#download">Get the app</a>
-          <a class="btn ghost" href="#app">See the app <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></a>
+          </div>
         </div>
+
+      </div>
+      <div class="hs-nav">
+        <button class="hs-arrow" type="button" data-step="-1" aria-label="Previous"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41,16.58L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.58Z"/></svg></button>
+        <button class="hs-dot" type="button" aria-label="Slide 1" aria-current="true"></button>
+        <button class="hs-dot" type="button" aria-label="Slide 2" aria-current="false"></button>
+        <button class="hs-dot" type="button" aria-label="Slide 3" aria-current="false"></button>
+        <button class="hs-arrow" type="button" data-step="1" aria-label="Next"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ANONYMITY AND PRIVACY ============ -->
+  <section class="band" id="anonymity">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Anonymity and privacy</span>
+        <h2>What you write never leads back to you</h2>
+        <p>That is the one rule Glasnik is built around. This is what it means in practice. The full detail is in our <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v">0</div><div class="l">real names or companies shown on posts</div></div>
+        <div class="stat"><div class="v">0</div><div class="l">advertising or analytics trackers in the app</div></div>
+        <div class="stat"><div class="v">EU</div><div class="l">where our servers and database run</div></div>
+      </div>
+      <ul class="rules">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg><span><strong>No real names.</strong>You post under a username and your job title. Your company is never shown on posts.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg><span><strong>Anonymous whenever you want.</strong>Post or reply with no username, avatar or company. Only your job title shows.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2,5.27L3.28,4L20,20.72L18.73,22L15.65,18.92C14.5,19.3 13.28,19.5 12,19.5C7,19.5 2.73,16.39 1,12C1.69,10.24 2.79,8.69 4.19,7.46L2,5.27M12,9A3,3 0 0,1 15,12C15,12.35 14.94,12.69 14.83,13L11,9.17C11.31,9.06 11.65,9 12,9M12,4.5C17,4.5 21.27,7.61 23,12C22.18,14.08 20.79,15.88 19,17.19L17.58,15.76C18.94,14.82 20.06,13.54 20.82,12C19.17,8.64 15.76,6.5 12,6.5C10.91,6.5 9.84,6.68 8.84,7L7.3,5.47C8.74,4.85 10.33,4.5 12,4.5M3.18,12C4.83,15.36 8.24,17.5 12,17.5C12.69,17.5 13.37,17.43 14,17.29L11.72,15C10.29,14.85 9.15,13.71 9,12.28L5.6,8.87C4.61,9.72 3.78,10.78 3.18,12Z"/></svg><span><strong>We don't store your work email.</strong>Only a scrambled copy that can't be turned back into the address, plus the domain.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84,22.73L18.11,20H3V19L5,17V11C5,9.86 5.29,8.73 5.83,7.72L1.11,3L2.39,1.73L22.11,21.46L20.84,22.73M19,15.8V11C19,7.9 16.97,5.17 14,4.29C14,4.19 14,4.1 14,4A2,2 0 0,0 12,2A2,2 0 0,0 10,4C10,4.1 10,4.19 10,4.29C9.71,4.38 9.42,4.5 9.14,4.63L19,14.5M10,21A2,2 0 0,0 12,23A2,2 0 0,0 14,21"/></svg><span><strong>Notifications without names.</strong>Your lock screen never shows who replied or what they wrote.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,21C15.75,20 19,15.54 19,11.22V6.3L12,3.18L5,6.3V11.22C5,15.54 8.25,20 12,21M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9"/></svg><span><strong>No ads, no trackers.</strong>Nothing in the app tracks you for advertising or analytics, and we don't sell data.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4,1H20A1,1 0 0,1 21,2V6A1,1 0 0,1 20,7H4A1,1 0 0,1 3,6V2A1,1 0 0,1 4,1M4,9H20A1,1 0 0,1 21,10V14A1,1 0 0,1 20,15H4A1,1 0 0,1 3,14V10A1,1 0 0,1 4,9M4,17H20A1,1 0 0,1 21,18V22A1,1 0 0,1 20,23H4A1,1 0 0,1 3,22V18A1,1 0 0,1 4,17M9,5H10V3H9V5M9,13H10V11H9V13M9,21H10V19H9V21M5,3V5H7V3H5M5,11V13H7V11H5M5,19V21H7V19H5Z"/></svg><span><strong>Your data stays in the EU.</strong>Servers and database run in the EU, under the GDPR. Crash reports go to our own servers, without your login.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.36,6L12.76,8H18V14H14.64L14.24,12H7V6H12.36M14,4H5V21H7V14H12.6L13,16H20V6H14.4"/></svg><span><strong>Report and block, any time.</strong>Never behind payment, reputation or anything else.</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6,19A2,2 0 0,0 8,21H16A2,2 0 0,0 18,19V7H6V19M8,9H16V19H8V9M15.5,4L14.5,3H9.5L8.5,4H5V6H19V4H15.5Z"/></svg><span><strong>Delete means delete.</strong>Your posts, history and verification are removed.</span></li>
+      </ul>
+      <p class="example-note">Coming in the next update: a recovery code to find your anonymous posts on a new phone, and private guild names that can't be linked to your account.</p>
+    </div>
+  </section>
+
+  <!-- ============ VERIFICATION ============ -->
+  <section class="band" id="verification">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How verification works</span>
+        <h2>We check where you work, and nothing else</h2>
+        <p>No ID, no selfie, no phone number. Just a code sent to your work email.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Get a code</h3><p>Type your work email. We send a six-digit code to it, and you type the code into the app.</p></div>
+        <div class="step"><div class="n">2</div><h3>We drop the address</h3><p>We keep a scrambled version that can't be turned back into your email, plus the domain (like company.bg) to know your employer. The address itself is not stored.</p></div>
+        <div class="step"><div class="n">3</div><h3>Post</h3><p>Others see a verified member with a username and job title. Not your name, and not your company.</p></div>
       </div>
     </div>
   </section>
@@ -169,43 +244,7 @@
     </div>
   </section>
 
-  <!-- ============ VERIFICATION ============ -->
-  <section class="band" id="verification">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">How verification works</span>
-        <h2>We check where you work, and nothing else</h2>
-        <p>No ID, no selfie, no phone number. Just a code sent to your work email.</p>
-      </div>
-      <div class="steps">
-        <div class="step"><div class="n">1</div><h3>Get a code</h3><p>Type your work email. We send a six-digit code to it, and you type the code into the app.</p></div>
-        <div class="step"><div class="n">2</div><h3>We drop the address</h3><p>We keep a scrambled version that can't be turned back into your email, plus the domain (like company.bg) to know your employer. The address itself is not stored.</p></div>
-        <div class="step"><div class="n">3</div><h3>Post</h3><p>Others see a verified member with a username and job title. Not your name, and not your company.</p></div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ============ APPROACH ============ -->
-  <section class="band" id="approach">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Our approach</span>
-        <h2>Made in Bulgaria, run in the EU</h2>
-        <p>Glasnik is made in Sofia and runs on servers in the EU, under the GDPR. There are no ads, and we don't sell data. Our <a href="guidelines.html">Community Guidelines</a> set out what is welcome, and organisations can raise concerns through our <a href="employers.html">Notice and Action</a> process. The full detail is in our <a href="privacy.html">Privacy Policy</a>.</p>
-      </div>
-      <div class="stats">
-        <div class="stat"><div class="v">0</div><div class="l">advertising or analytics trackers in the app</div></div>
-        <div class="stat"><div class="v">EU</div><div class="l">where our servers and database run</div></div>
-        <div class="stat"><div class="v">24h</div><div class="l">our target for reviewing every report</div></div>
-      </div>
-      <ul class="rules">
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2,5.27L3.28,4L20,20.72L18.73,22L15.65,18.92C14.5,19.3 13.28,19.5 12,19.5C7,19.5 2.73,16.39 1,12C1.69,10.24 2.79,8.69 4.19,7.46L2,5.27M12,9A3,3 0 0,1 15,12C15,12.35 14.94,12.69 14.83,13L11,9.17C11.31,9.06 11.65,9 12,9M12,4.5C17,4.5 21.27,7.61 23,12C22.18,14.08 20.79,15.88 19,17.19L17.58,15.76C18.94,14.82 20.06,13.54 20.82,12C19.17,8.64 15.76,6.5 12,6.5C10.91,6.5 9.84,6.68 8.84,7L7.3,5.47C8.74,4.85 10.33,4.5 12,4.5M3.18,12C4.83,15.36 8.24,17.5 12,17.5C12.69,17.5 13.37,17.43 14,17.29L11.72,15C10.29,14.85 9.15,13.71 9,12.28L5.6,8.87C4.61,9.72 3.78,10.78 3.18,12Z"/></svg><span><strong>Your work email stays private.</strong>Kept only in protected form, never shown, never next to your posts.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.36,6L12.76,8H18V14H14.64L14.24,12H7V6H12.36M14,4H5V21H7V14H12.6L13,16H20V6H14.4"/></svg><span><strong>Report, block and delete are never gated.</strong>Not behind payment, reputation or anything else.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6,19A2,2 0 0,0 8,21H16A2,2 0 0,0 18,19V7H6V19M8,9H16V19H8V9M15.5,4L14.5,3H9.5L8.5,4H5V6H19V4H15.5Z"/></svg><span><strong>Deleting your account deletes it.</strong>Your posts, history and verification are removed.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4,1H20A1,1 0 0,1 21,2V6A1,1 0 0,1 20,7H4A1,1 0 0,1 3,6V2A1,1 0 0,1 4,1M4,9H20A1,1 0 0,1 21,10V14A1,1 0 0,1 20,15H4A1,1 0 0,1 3,14V10A1,1 0 0,1 4,9M4,17H20A1,1 0 0,1 21,18V22A1,1 0 0,1 20,23H4A1,1 0 0,1 3,22V18A1,1 0 0,1 4,17M9,5H10V3H9V5M9,13H10V11H9V13M9,21H10V19H9V21M5,3V5H7V3H5M5,11V13H7V11H5M5,19V21H7V19H5Z"/></svg><span><strong>Crash reports stay with us.</strong>They go to our own servers, sent without your login, so they are not linked to you.</span></li>
-      </ul>
-    </div>
-  </section>
 
   <!-- ============ DOWNLOAD ============ -->
   <section class="band" id="download">
@@ -293,6 +332,31 @@
 </footer>
 
 <script>
+// Top section: three slides (swipe, arrows, dots or the keyboard's arrow keys)
+(function () {
+  var track = document.querySelector('.hs-track');
+  if (!track) return;
+  var slides = track.children, dots = document.querySelectorAll('.hs-dot'), arrows = document.querySelectorAll('.hs-arrow');
+  function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function go(i) { i = Math.max(0, Math.min(slides.length - 1, i)); track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }); }
+  function update() {
+    var i = current();
+    dots.forEach(function (d, k) { d.setAttribute('aria-current', String(k === i)); });
+    arrows[0].disabled = i === 0;
+    arrows[1].disabled = i === slides.length - 1;
+  }
+  dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); }); });
+  arrows.forEach(function (a) { a.addEventListener('click', function () { go(current() + Number(a.dataset.step)); }); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+  });
+  var t = null;
+  track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, 60); });
+  window.addEventListener('resize', function () { go(current()); });
+  update();
+})();
+
 // Feature tabs ("What we do")
 document.querySelectorAll('.tab').forEach(function (tab) {
   tab.addEventListener('click', function () {
