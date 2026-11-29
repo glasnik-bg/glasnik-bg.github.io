@@ -17,7 +17,7 @@
 <link rel="preload" href="fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=20261129k">
+<link rel="stylesheet" href="site.css?v=20261129l">
 </head>
 <body>
 
@@ -27,7 +27,6 @@
     <nav class="site">
       <a href="index.html#anonymity">Anonymity</a>
       <a href="index.html#what-we-do">What we do</a>
-      <a href="index.html#app">The app</a>
       <a href="company.html">Company</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
@@ -62,7 +61,7 @@
           <div class="hs-text">
             <h1>Talk about work.<br><span class="grad">Without your name on it.</span></h1>
             <p class="lead">Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work, about pay, teams, interviews and careers, and get <span class="hl">honest answers from people who know</span>. <span class="hl-o">Nobody sees who you are</span>.</p>
-            <div class="btns"><a class="btn" href="#anonymity">How we keep you anonymous</a><a class="btn ghost" href="#app">See the app <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></a></div>
+            <div class="btns"><a class="btn" href="#anonymity">How we keep you anonymous</a><a class="btn ghost" href="#what-we-do">See the app <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></a></div>
           </div>
         </div>
 
@@ -141,14 +140,15 @@
       <div class="tabs" role="tablist" aria-label="Features">
         <button class="tab" role="tab" aria-selected="true" aria-controls="f1" data-f="f1"><span class="n">01</span> Guilds</button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="f2" data-f="f2"><span class="n">02</span> Daily question</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f3" data-f="f3"><span class="n">03</span> Posts &amp; polls</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f4" data-f="f4"><span class="n">04</span> Privacy</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="f3" data-f="f3"><span class="n">03</span> Posts &amp; replies</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="f5" data-f="f5"><span class="n">04</span> Posting anonymously</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="f4" data-f="f4"><span class="n">05</span> Privacy</button>
       </div>
 
       <div class="feature on" id="f1" role="tabpanel">
         <div>
           <div class="kicker">Communities</div>
-          <h3 style="font-size:1.6rem;margin-top:0">Guilds</h3>
+          <h3 class="f-title">Guilds</h3>
           <p>Groups for a profession, an industry, a city or an event. Ask the questions you would not put in a chat your manager can read.</p>
           <ul class="ticks">
             <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Join as many guilds as you like, or start your own.</li>
@@ -163,7 +163,7 @@
       <div class="feature" id="f2" role="tabpanel">
         <div>
           <div class="kicker">Feeds</div>
-          <h3 style="font-size:1.6rem;margin-top:0">For You, Trending and one question a day</h3>
+          <h3 class="f-title">For You, Trending and one question a day</h3>
           <p>For You shows posts picked for you. Trending shows what people are talking about right now. And every day there is one question everyone can answer with a tap.</p>
           <ul class="ticks">
             <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> For You and Trending feeds, and Explore by topic.</li>
@@ -177,7 +177,7 @@
       <div class="feature" id="f3" role="tabpanel">
         <div>
           <div class="kicker">Conversation</div>
-          <h3 style="font-size:1.6rem;margin-top:0">Posts, polls and comments</h3>
+          <h3 class="f-title">Posts, polls and comments</h3>
           <p>Write a post or run a poll under your username, with your job title beside it. Your company is never shown. For the touchy topics, post anonymously: then even your username is left off.</p>
           <ul class="ticks">
             <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Text posts up to 750 characters, and polls.</li>
@@ -189,10 +189,24 @@
         <div class="shot"><img src="img/screens/3-conversation.jpg" width="660" height="1435" loading="lazy" alt="A post with its replies in the Glasnik app, answered anonymously"></div>
       </div>
 
+      <div class="feature" id="f5" role="tabpanel">
+        <div>
+          <div class="kicker">Anonymous</div>
+          <h3 class="f-title">Posting anonymously</h3>
+          <p>Before every post or reply, choose how you appear: your username and job title, or anonymous with just your job title. Your company is never shown either way.</p>
+          <ul class="ticks">
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> No username, no avatar, no company.</li>
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Anonymous replies show as "Anonymous 1", "Anonymous 2", counted again under every post.</li>
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Only your phone can prove a post is yours, so only you can edit or delete it.</li>
+          </ul>
+        </div>
+        <div class="shot"><img src="img/screens/2-post.jpg" width="660" height="1435" loading="lazy" alt="Writing a new post in the Glasnik app, posting as anonymous with only the job title shown"></div>
+      </div>
+
       <div class="feature" id="f4" role="tabpanel">
         <div>
           <div class="kicker">Your controls</div>
-          <h3 style="font-size:1.6rem;margin-top:0">Privacy settings</h3>
+          <h3 class="f-title">Privacy settings</h3>
           <p>Start every post as anonymous if you like, and still choose each time. Notifications never show names or what anyone wrote.</p>
           <ul class="ticks">
             <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Anonymous by default, or post by post.</li>
@@ -206,38 +220,6 @@
       <p class="example-note">Screenshots from the app. The posts and names in them are made up.</p>
     </div>
   </section>
-
-  <!-- ============ THE APP ============ -->
-  <section class="band" id="app">
-    <div class="wrap">
-      <div class="section-head center">
-        <span class="eyebrow">The app</span>
-        <h2>What the app looks like</h2>
-        <p>These are the real screens on an iPhone. Tap through them.</p>
-      </div>
-      <div class="demo">
-        <div class="demo-list" role="tablist" aria-label="App screens">
-          <button class="demo-item" role="tab" aria-selected="true" data-s="s1"><span class="t"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9,13H15V19H18V10L12,5.5L6,10V19H9V13M4,21V9L12,3L20,9V21H4Z"/></svg> Home</span><p>Your name stays hidden until you tap the eye. Today's question at the top, then your For You and Trending feeds.</p></button>
-          <button class="demo-item" role="tab" aria-selected="false" data-s="s2"><span class="t"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,5A3.5,3.5 0 0,0 8.5,8.5A3.5,3.5 0 0,0 12,12A3.5,3.5 0 0,0 15.5,8.5A3.5,3.5 0 0,0 12,5M12,7A1.5,1.5 0 0,1 13.5,8.5A1.5,1.5 0 0,1 12,10A1.5,1.5 0 0,1 10.5,8.5A1.5,1.5 0 0,1 12,7M5.5,8A2.5,2.5 0 0,0 3,10.5C3,11.44 3.53,12.25 4.29,12.68C4.65,12.88 5.06,13 5.5,13C5.94,13 6.35,12.88 6.71,12.68C7.08,12.47 7.39,12.17 7.62,11.81C6.89,10.86 6.5,9.7 6.5,8.5C6.5,8.41 6.5,8.31 6.5,8.22C6.2,8.08 5.86,8 5.5,8M18.5,8C18.14,8 17.8,8.08 17.5,8.22C17.5,8.31 17.5,8.41 17.5,8.5C17.5,9.7 17.11,10.86 16.38,11.81C16.5,12 16.63,12.15 16.78,12.3C16.94,12.45 17.1,12.58 17.29,12.68C17.65,12.88 18.06,13 18.5,13C18.94,13 19.35,12.88 19.71,12.68C20.47,12.25 21,11.44 21,10.5A2.5,2.5 0 0,0 18.5,8M12,14C9.66,14 5,15.17 5,17.5V19H19V17.5C19,15.17 14.34,14 12,14M4.71,14.55C2.78,14.78 0,15.76 0,17.5V19H3V17.07C3,16.06 3.69,15.22 4.71,14.55M19.29,14.55C20.31,15.22 21,16.06 21,17.07V19H24V17.5C24,15.76 21.22,14.78 19.29,14.55M12,16C13.53,16 15.24,16.5 16.23,17H7.77C8.76,16.5 10.47,16 12,16Z"/></svg> Guilds</span><p>Groups for your profession, industry, city or an event. Join with a tap, or with an invite code.</p></button>
-          <button class="demo-item" role="tab" aria-selected="false" data-s="s3"><span class="t"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15,4V11H5.17L4,12.17V4H15M16,2H3A1,1 0 0,0 2,3V17L6,13H16A1,1 0 0,0 17,12V3A1,1 0 0,0 16,2M21,6H19V15H6V17A1,1 0 0,0 7,18H18L22,22V7A1,1 0 0,0 21,6Z"/></svg> Posts and comments</span><p>Reply under your username or anonymously. Your own replies are marked, so the thread is easy to follow.</p></button>
-          <button class="demo-item" role="tab" aria-selected="false" data-s="s4"><span class="t"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg> Posting anonymously</span><p>Before every post, choose how you appear: your username and job title, or anonymous with just your job title. Your company is never shown either way.</p></button>
-        </div>
-        <div class="phone-wrap">
-          <div class="phone" aria-label="Glasnik app screens">
-            <div class="screen shots">
-              <img class="scr on" id="s1" src="img/screens/1-home.jpg" width="660" height="1435" alt="Home: the question of the day and the For You feed">
-              <img class="scr" id="s2" src="img/screens/4-guilds.jpg" width="660" height="1435" loading="lazy" alt="Guilds: the guilds you joined">
-              <img class="scr" id="s3" src="img/screens/3-conversation.jpg" width="660" height="1435" loading="lazy" alt="A post and its replies">
-              <img class="scr" id="s4" src="img/screens/2-post.jpg" width="660" height="1435" loading="lazy" alt="Writing a new post as anonymous">
-            </div>
-          </div>
-          <div class="demo-dots"><span class="on"></span><span></span><span></span><span></span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
 
   <!-- ============ DOWNLOAD ============ -->
   <section class="band" id="download">
@@ -357,28 +339,6 @@ document.querySelectorAll('.tab').forEach(function (tab) {
     document.querySelectorAll('.feature').forEach(function (f) { f.classList.toggle('on', f.id === tab.dataset.f); });
   });
 });
-
-// App screens: tap a description (or let it cycle on its own)
-(function () {
-  var items = Array.prototype.slice.call(document.querySelectorAll('.demo-item'));
-  var dots = Array.prototype.slice.call(document.querySelectorAll('.demo-dots span'));
-  var current = 0, timer = null;
-  function show(i) {
-    current = i;
-    items.forEach(function (it, k) { it.setAttribute('aria-selected', String(k === i)); });
-    dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
-    var id = items[i].dataset.s;
-    document.querySelectorAll('.scr').forEach(function (s) { s.classList.toggle('on', s.id === id); });
-  }
-  function start() {
-    stop();
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    timer = setInterval(function () { show((current + 1) % items.length); }, 5000);
-  }
-  function stop() { if (timer) clearInterval(timer); timer = null; }
-  items.forEach(function (it, k) { it.addEventListener('click', function () { show(k); stop(); }); });
-  start();
-})();
 
 </script>
 </body>
