@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://glasnik.bg/</loc><xhtml:link rel="alternate" hreflang="en" href="https://glasnik.bg/"/><xhtml:link rel="alternate" hreflang="bg" href="https://glasnik.bg/bg/"/></url>
+  <url><loc>https://glasnik.bg/bg/</loc><xhtml:link rel="alternate" hreflang="en" href="https://glasnik.bg/"/><xhtml:link rel="alternate" hreflang="bg" href="https://glasnik.bg/bg/"/></url>
+  <url><loc>https://glasnik.bg/get/</loc></url>
+  <url><loc>https://glasnik.bg/child-safety.html</loc></url>
+  <url><loc>https://glasnik.bg/company.html</loc></url>
+  <url><loc>https://glasnik.bg/contact.html</loc></url>
+  <url><loc>https://glasnik.bg/cookies.html</loc></url>
+  <url><loc>https://glasnik.bg/delete-account.html</loc></url>
+  <url><loc>https://glasnik.bg/employers.html</loc></url>
+  <url><loc>https://glasnik.bg/guidelines.html</loc></url>
+  <url><loc>https://glasnik.bg/privacy.html</loc></url>
+  <url><loc>https://glasnik.bg/support.html</loc></url>
+  <url><loc>https://glasnik.bg/terms.html</loc></url>
+</urlset>

@@ -10,7 +10,9 @@ Served at **https://glasnik.bg** via the `CNAME` file.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — product overview, waiting-list form, company block |
+| `index.html`, `bg/index.html` | Home in English and Bulgarian (from 1.2.2). A visitor whose browser is in Bulgarian goes from `/` to `/bg/`; the "English" link brings them back with `?lang=en`. Nothing is saved on their computer |
+| `get/` | One link for posters, stories and the QR code: opens the App Store or Google Play |
+| `404.html`, `robots.txt`, `sitemap.xml` | Wrong addresses, and what search engines need |
 | `company.html` | Registered company details — the page an Apple reviewer looks for |
 | `contact.html` | Contact addresses and registered office |
 | `support.html` | User support — the App Store Connect *Support URL* |
@@ -20,14 +22,19 @@ Served at **https://glasnik.bg** via the `CNAME` file.
 | `cookies.html` | Cookie Policy |
 | `employers.html` | For Employers |
 | `delete-account.html` | Account deletion — required by App Store Guideline 5.1.1(v) |
-| `site.css` | The single stylesheet for every page |
+| `home.css`, `home.js`, `lang.js` | The home pages, `/get` and "not found" |
+| `site.css` | Every other page |
 | `img/` | Logo (`logo.png`), wordmark artwork (`wordmark.png`, `wordmark-white.png`), favicon, Apple touch icon and the social-share image (`og.jpg`). Exported from the app repo (`frontend/assets`, October 2026 logo) |
-| `img/avatars/` | The app's own avatar illustrations (SVG), used in the example posts and the phone mock-up |
+| `img/app/` | The app's own screens, with made-up content |
+| `img/film/` | The launch film, hosted by us |
+| `img/share-en.jpg`, `img/share-bg.jpg` | The picture shown when a link is shared |
 | `fonts/` | Manrope, the app's typeface, self-hosted (SIL Open Font License, `fonts/OFL.txt`) so the site makes no requests to Google or any other third party |
 
-All pages share one header (logo + wordmark images), one footer and one stylesheet. The look follows the app's dark theme: surface `#0B1530`, cards `#13213F`, primary `#8EBFF5`, coral `#F07152`, logo gradient `#0969D0 → #0548A8 → #032D79`. If you add a page, copy
-the `<header class="site">` and `<footer class="site">` blocks from any existing
-page verbatim so the chrome stays identical.
+The look follows the app (`frontend/src/theme/colors.ts`, light): ghost white `#F8F8FF`, white paper, ink `#10192F`, royal blue `#0B4FB8`, the logo's blue for the envelope. If you add a page, copy the header and footer from an existing one.
+
+**Nothing is loaded from other companies**, and the home pages say so to the browser (`Content-Security-Policy`). No analytics, no fonts, no video players from elsewhere, and never the API's address.
+
+**What the site says has to match** `privacy.html` (the same text as `legal/PRIVACY_POLICY.md` in the app's repo) and what the app does.
 
 ## Registered company details
 

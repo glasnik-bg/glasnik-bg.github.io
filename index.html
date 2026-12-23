@@ -2,347 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Glasnik · anonymous and private talk about work</title>
-<meta name="description" content="Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work and get honest answers. Nobody sees who you are.">
-<meta name="author" content="ГЛАСНИК ООД (GLASNIK LTD OOD)">
-<meta name="theme-color" content="#F2F6FC">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>glasnik · Talk about work</title>
+<meta name="description" content="The professional network where ideas matter more than names. Made in Sofia, for iPhone and Android.">
+<meta name="theme-color" content="#F8F8FF">
 <link rel="canonical" href="https://glasnik.bg/">
+<link rel="alternate" hreflang="en" href="https://glasnik.bg/">
+<link rel="alternate" hreflang="bg" href="https://glasnik.bg/bg/">
+<link rel="alternate" hreflang="x-default" href="https://glasnik.bg/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glasnik">
-<meta property="og:title" content="Glasnik · anonymous and private talk about work">
-<meta property="og:description" content="The anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Nobody sees who you are.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Say what you think.">
+<meta property="og:description" content="The professional network where ideas matter more than names. Made in Sofia, for iPhone and Android.">
 <meta property="og:url" content="https://glasnik.bg/">
-<meta property="og:image" content="https://glasnik.bg/img/og.jpg">
-<link rel="preload" href="fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:image" content="https://glasnik.bg/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="lang.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/manrope-latin-800-normal.woff2">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://glasnik.bg/#org", "name": "Glasnik", "legalName": "ГЛАСНИК ООД (GLASNIK LTD OOD)", "url": "https://glasnik.bg/", "logo": "https://glasnik.bg/img/seal.png", "vatID": "BG208861127", "email": "contact@glasnik.bg", "sameAs": ["https://www.facebook.com/glasnikapp", "https://www.instagram.com/glasnik.app/", "https://x.com/glasnik_app"]}, {"@type": "MobileApplication", "name": "Glasnik", "operatingSystem": "iOS, Android", "applicationCategory": "SocialNetworkingApplication", "inLanguage": ["bg", "en"], "installUrl": ["https://apps.apple.com/bg/app/glasnik/id6819084732", "https://play.google.com/store/apps/details?id=bg.glasnik"], "publisher": {"@id": "https://glasnik.bg/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}]}</script>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=20261224">
+<link rel="stylesheet" href="home.css?v=20261224a">
 </head>
 <body>
-
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Glasnik home"><img src="img/logo.png" alt="" width="34" height="34"><img class="word" src="img/wordmark.svg" alt="glasnik" height="24"></a>
-    <nav class="site">
-      <a href="index.html#anonymity">Anonymity</a>
-      <a href="index.html#what-we-do">What we do</a>
-      <a href="company.html">Company</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a class="nav-cta" href="index.html#download">Get the app</a>
-    </nav>
-  </div>
-</header>
-
+<div class="top"><div class="w"><a class="brand" href="index.html?lang=en" aria-label="glasnik"><img src="img/seal.png" alt="" width="32" height="32"><img src="img/wordmark.svg" alt="glasnik" width="76" height="22"></a><a class="nav" href="privacy.html">Privacy</a><a class="nav" href="support.html">Support</a><a class="lang" href="bg/" lang="bg" hreflang="bg" aria-label="Български"><span class="long">Български</span><span class="brief">BG</span></a><a class="btn small" href="#download">Get the app</a></div></div>
 <main>
+<section class="hero"><div class="w"><div class="say"><h1>Say what you think.</h1><p class="sub"><span class="s">The professional network where ideas matter more than names.</span></p><div class="stores"><a class="btn" href="https://apps.apple.com/bg/app/glasnik/id6819084732"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=bg.glasnik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/></svg>Google Play</a></div><div class="scan"><span class="qr"><svg viewBox="0 0 25 25" shape-rendering="crispEdges" role="img" aria-label="QR: glasnik.bg/get"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM14 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM24 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM0 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM0 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z" fill="#10192F"/></svg></span>Scan to get the app</div></div><div class="phone"><img src="img/app/home-en.webp" width="640" height="1385" alt="Home in the app: the question of the day and the first posts" fetchpriority=high></div></div>
+<div class="pocket" aria-hidden="true"><svg viewBox="0 0 1000 150" preserveAspectRatio="none"><path d="M0 0L440 78Q500 90 560 78L1000 0V150H0Z" fill="#0B47A3"/></svg></div></section>
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="home" aria-roledescription="carousel" aria-label="About Glasnik">
-    <div class="wrap">
-      <div class="hs-track" tabindex="0">
+<section class="blue on-blue film"><div class="w"><div class="box"><video src="img/film/glasnik-en.mp4" poster="img/film/glasnik-en.jpg" width="720" height="1280" preload="none" playsinline></video></div><div class="words"><h2>Less tracking.<br>More talking.</h2><button class="btn white play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8,5.14V19.14L19,12.14L8,5.14Z"/></svg>Watch, 47 seconds</button></div></div></section>
 
-        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
-          <div class="hs-cover">
-            <div>
-              <div class="hs-brand"><img src="img/logo.png" alt="" width="84" height="84"><img class="hs-word" src="img/wordmark.svg" alt="glasnik" width="784" height="228"></div>
-              <p class="hs-line">Say what you <em>really</em> think.</p>
-              <p class="hs-sub">The anonymous knowledge-sharing network for professionals in Bulgaria and the EU.</p>
-            </div>
-            <div class="hs-stack" aria-hidden="true">
-              <div class="hs-card c1"><div class="hd"><span class="av2" style="background:#FFD3B8"></span><div><span class="hs-pill">Anonymous</span><div class="hs-meta">Software Engineer · 2h</div></div></div><div class="hs-bar" style="width:94%"></div><div class="hs-bar" style="width:82%"></div><div class="hs-bar" style="width:58%"></div></div>
-              <div class="hs-card c2"><div class="hd"><span class="av2" style="background:#C7E9D9"></span><div><span class="hs-pill">Question of the day</span><div class="hs-meta">Glasnik · today</div></div></div><div class="hs-bar" style="width:78%"></div><div class="hs-poll"><i style="width:64%"></i></div><div class="hs-poll"><i style="width:36%"></i></div></div>
-              <div class="hs-card c3"><div class="hd"><span class="av2" style="background:#DCD3FF"></span><div><span class="hs-pill">Anonymous</span><div class="hs-meta">Product Manager · in a guild</div></div></div><div class="hs-bar" style="width:90%"></div><div class="hs-bar" style="width:66%"></div></div>
-            </div>
-          </div>
-        </div>
+<section class="trust" id="anonymity"><div class="w"><div class="words"><svg class="env" viewBox="0 0 124 80" aria-hidden="true"><rect x=".75" y=".75" width="122.5" height="78.5" rx="15" fill="#fff" stroke="#D3DFF5" stroke-width="1.5"/><path d="M6 75L47 39M118 75L77 39" stroke="#D3DFF5" stroke-width="1.5" stroke-linecap="round" fill="none"/><path d="M4 9.500Q8.500 .75 18 .75H106Q115.500 .75 120 9.500L70 47Q62 53 54 47Z" fill="#F4F8FF" stroke="#D3DFF5" stroke-width="1.5" stroke-linejoin="round"/><image href="img/seal.png" x="46" y="30" width="32" height="32"/></svg><h2>Privacy is trust.</h2><a class="btn small" href="privacy.html">How it works</a></div><ul class="lines"><li><b><span class="s">Private by design.</span></b><p><span class="s">Share what you know, under a username or anonymously.</span></p></li><li><b><span class="s">Professional by design.</span></b><p><span class="s">Verified once, to keep every conversation worth having.</span></p></li><li><b><span class="s">Your attention is not for sale.</span></b><p><span class="s">No ads.</span> <span class="s">No trackers.</span></p></li><li><b><span class="s">European at heart.</span></b><p><span class="s">Made in Sofia.</span> <span class="s">Runs in the EU.</span></p></li></ul></div></section>
 
-        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-          <div class="hs-text">
-            <h1>Talk about work.<br><span class="grad">Without your name on it.</span></h1>
-            <p class="lead">Glasnik is an anonymous knowledge-sharing network for professionals in Bulgaria and the EU. Ask what you can't ask at work, about pay, teams, interviews and careers, and get <span class="hl">honest answers from people who know</span>. <span class="hl-o">Nobody sees who you are</span>.</p>
-            <div class="btns"><a class="btn" href="#anonymity">How we keep you anonymous</a><a class="btn ghost" href="#what-we-do">See the app <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></a></div>
-          </div>
-        </div>
+<section class="blue on-blue ask"><div class="w"><div class="words"><h2>A question a day.</h2><p class="sub">Tap, and see where others stand.</p></div>
+<div class="letter"><div class="lt"><span class="k"><img src="img/seal.png" alt="" width="24" height="24">Today’s question</span><p class="q" id="q">How many days a week do you work from the office?</p></div><div role="group" aria-labelledby="q"><button type="button" aria-pressed="false"><span class="fill"></span><span class="mark"><span class="o"></span><img src="img/seal.png" alt="" width="32" height="32"></span><span class="t">None</span><span class="p"></span></button><button type="button" aria-pressed="false"><span class="fill"></span><span class="mark"><span class="o"></span><img src="img/seal.png" alt="" width="32" height="32"></span><span class="t">1–2</span><span class="p"></span></button><button type="button" aria-pressed="false"><span class="fill"></span><span class="mark"><span class="o"></span><img src="img/seal.png" alt="" width="32" height="32"></span><span class="t">3–4</span><span class="p"></span></button><button type="button" aria-pressed="false"><span class="fill"></span><span class="mark"><span class="o"></span><img src="img/seal.png" alt="" width="32" height="32"></span><span class="t">All five</span><span class="p"></span></button></div>
+<div class="lf"><svg viewBox="0 0 470 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="pk" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C66D2"/><stop offset=".5" stop-color="#0B47A3"/><stop offset="1" stop-color="#072C70"/></linearGradient></defs><path d="M0 0L205 24Q235 28 265 24L470 0V100H0Z" fill="url(#pk)"/></svg><span>An example. The app has a new one every morning.</span></div></div></div></section>
 
-        <div class="hs-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-          <div class="hs-text">
-            <span class="eyebrow">Now on the App Store and Google Play</span>
-            <p class="hs-line">Get Glasnik. It's free.</p>
-            <div class="btns" style="margin-bottom:28px">
-              <a class="btn" href="https://apps.apple.com/bg/app/glasnik/id6819084732"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg> App Store</a>
-              <a class="btn" href="https://play.google.com/store/apps/details?id=bg.glasnik"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg> Google Play</a>
-            </div>
-            <div class="chips">
-          <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M23,12L20.56,9.22L20.9,5.54L17.29,4.72L15.4,1.54L12,3L8.6,1.54L6.71,4.72L3.1,5.53L3.44,9.21L1,12L3.44,14.78L3.1,18.47L6.71,19.29L8.6,22.47L12,21L15.4,22.46L17.29,19.28L20.9,18.46L20.56,14.78L23,12M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/></svg> No ads or trackers</span>
-          <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg> No real names</span>
-          <span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,21C15.75,20 19,15.54 19,11.22V6.3L12,3.18L5,6.3V11.22C5,15.54 8.25,20 12,21M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9"/></svg> Runs in the EU</span>
-        </div>
-          </div>
-        </div>
+<section class="inside" id="what-we-do"><div class="w"><h2>Ask. Someone knows.</h2><div class="grid"><article class="card"><div><h3>Ask anything.</h3><p>With your username or anonymously. You choose.</p></div><div class="phone short"><img src="img/app/post-en.webp" width="640" height="968" alt="Choosing how to post: with a username or anonymously" loading=lazy></div></article><article class="card"><div><h3>Answers from experience.</h3><p>From professionals in your field.</p></div><div class="phone"><img src="img/app/talk-en.webp" width="640" height="1385" alt="A question with anonymous replies" loading=lazy></div></article><article class="card"><div><h3>Know your worth.</h3><p>Salary ranges for 122 professions.</p></div><div class="phone"><img src="img/app/pay-en.webp" width="640" height="1385" alt="Salary ranges for one job, junior to lead" loading=lazy></div></article><article class="card"><div><h3>Find your people.</h3><p>Guilds by role, industry and city.</p></div><div class="phone"><img src="img/app/guilds-en.webp" width="640" height="1385" alt="Guilds to join" loading=lazy></div></article></div></div></section>
 
-      </div>
-      <div class="hs-nav">
-        <button class="hs-arrow" type="button" data-step="-1" aria-label="Previous"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41,16.58L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.58Z"/></svg></button>
-        <button class="hs-dot" type="button" aria-label="Slide 1" aria-current="true"></button>
-        <button class="hs-dot" type="button" aria-label="Slide 2" aria-current="false"></button>
-        <button class="hs-dot" type="button" aria-label="Slide 3" aria-current="false"></button>
-        <button class="hs-arrow" type="button" data-step="1" aria-label="Next"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ANONYMITY AND PRIVACY ============ -->
-  <section class="band" id="anonymity">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Anonymity and privacy</span>
-        <h2>Nobody sees your name, your email or your employer</h2>
-        <p>That is the one rule Glasnik is built around. This is what it means in practice. The full detail is in our <a href="privacy.html">Privacy Policy</a>.</p>
-      </div>
-      <div class="stats">
-        <div class="stat"><div class="v">0</div><div class="l">real names or companies shown on posts</div></div>
-        <div class="stat"><div class="v">0</div><div class="l">advertising or analytics trackers in the app</div></div>
-        <div class="stat"><div class="v">EU</div><div class="l">where our servers and database run</div></div>
-      </div>
-      <ul class="rules">
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg><span><strong>No real names.</strong>You post under a username and your job title. Your company is never shown on posts.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg><span><strong>Anonymous whenever you want.</strong>Post or reply with no username, avatar or company. Only your job title shows.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2,5.27L3.28,4L20,20.72L18.73,22L15.65,18.92C14.5,19.3 13.28,19.5 12,19.5C7,19.5 2.73,16.39 1,12C1.69,10.24 2.79,8.69 4.19,7.46L2,5.27M12,9A3,3 0 0,1 15,12C15,12.35 14.94,12.69 14.83,13L11,9.17C11.31,9.06 11.65,9 12,9M12,4.5C17,4.5 21.27,7.61 23,12C22.18,14.08 20.79,15.88 19,17.19L17.58,15.76C18.94,14.82 20.06,13.54 20.82,12C19.17,8.64 15.76,6.5 12,6.5C10.91,6.5 9.84,6.68 8.84,7L7.3,5.47C8.74,4.85 10.33,4.5 12,4.5M3.18,12C4.83,15.36 8.24,17.5 12,17.5C12.69,17.5 13.37,17.43 14,17.29L11.72,15C10.29,14.85 9.15,13.71 9,12.28L5.6,8.87C4.61,9.72 3.78,10.78 3.18,12Z"/></svg><span><strong>We don't store your work email.</strong>Only a scrambled copy that can't be turned back into the address.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.06 13C15.2 13 13.64 14.33 13.24 16.1C12.29 15.69 11.42 15.8 10.76 16.09C10.35 14.31 8.79 13 6.94 13C4.77 13 3 14.79 3 17C3 19.21 4.77 21 6.94 21C9 21 10.68 19.38 10.84 17.32C11.18 17.08 12.07 16.63 13.16 17.34C13.34 19.39 15 21 17.06 21C19.23 21 21 19.21 21 17C21 14.79 19.23 13 17.06 13M6.94 19.86C5.38 19.86 4.13 18.58 4.13 17S5.39 14.14 6.94 14.14C8.5 14.14 9.75 15.42 9.75 17S8.5 19.86 6.94 19.86M17.06 19.86C15.5 19.86 14.25 18.58 14.25 17S15.5 14.14 17.06 14.14C18.62 14.14 19.88 15.42 19.88 17S18.61 19.86 17.06 19.86M22 10.5H2V12H22V10.5M15.53 2.63C15.31 2.14 14.75 1.88 14.22 2.05L12 2.79L9.77 2.05L9.72 2.04C9.19 1.89 8.63 2.17 8.43 2.68L6 9H18L15.56 2.68L15.53 2.63Z"/></svg><span><strong>Private guild names.</strong>Make a name for one guild. Other members can't link it to your account or to your names in other guilds.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7,14A2,2 0 0,1 5,12A2,2 0 0,1 7,10A2,2 0 0,1 9,12A2,2 0 0,1 7,14M12.65,10C11.83,7.67 9.61,6 7,6A6,6 0 0,0 1,12A6,6 0 0,0 7,18C9.61,18 11.83,16.33 12.65,14H17V18H21V14H23V10H12.65Z"/></svg><span><strong>A recovery code only you have.</strong>It finds your anonymous posts again on a new phone. We never see it.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84,22.73L18.11,20H3V19L5,17V11C5,9.86 5.29,8.73 5.83,7.72L1.11,3L2.39,1.73L22.11,21.46L20.84,22.73M19,15.8V11C19,7.9 16.97,5.17 14,4.29C14,4.19 14,4.1 14,4A2,2 0 0,0 12,2A2,2 0 0,0 10,4C10,4.1 10,4.19 10,4.29C9.71,4.38 9.42,4.5 9.14,4.63L19,14.5M10,21A2,2 0 0,0 12,23A2,2 0 0,0 14,21"/></svg><span><strong>Notifications without names.</strong>Your lock screen never shows who replied or what they wrote.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,21C15.75,20 19,15.54 19,11.22V6.3L12,3.18L5,6.3V11.22C5,15.54 8.25,20 12,21M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9"/></svg><span><strong>No ads, no trackers.</strong>Nothing in the app tracks you for advertising or analytics, and we don't sell data.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4,1H20A1,1 0 0,1 21,2V6A1,1 0 0,1 20,7H4A1,1 0 0,1 3,6V2A1,1 0 0,1 4,1M4,9H20A1,1 0 0,1 21,10V14A1,1 0 0,1 20,15H4A1,1 0 0,1 3,14V10A1,1 0 0,1 4,9M4,17H20A1,1 0 0,1 21,18V22A1,1 0 0,1 20,23H4A1,1 0 0,1 3,22V18A1,1 0 0,1 4,17M9,5H10V3H9V5M9,13H10V11H9V13M9,21H10V19H9V21M5,3V5H7V3H5M5,11V13H7V11H5M5,19V21H7V19H5Z"/></svg><span><strong>Servers in the EU.</strong>Our servers and database run in the EU, under the GDPR. Crash reports go to our own servers, without your login.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.36,6L12.76,8H18V14H14.64L14.24,12H7V6H12.36M14,4H5V21H7V14H12.6L13,16H20V6H14.4"/></svg><span><strong>Report and block, any time.</strong>Never behind payment, reputation or anything else.</span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6,19A2,2 0 0,0 8,21H16A2,2 0 0,0 18,19V7H6V19M8,9H16V19H8V9M15.5,4L14.5,3H9.5L8.5,4H5V6H19V4H15.5Z"/></svg><span><strong>Delete your account any time.</strong>Your profile, posts and verification are removed. For anonymous posts from another phone, use your recovery code first.</span></li>
-      </ul>
-      <div class="soon-block">
-        <span class="eyebrow">Coming soon</span>
-        <div class="steps">
-          <div class="step"><h3>A white paper</h3><p>A public write-up of how Glasnik's anonymity works, in plain words and in full technical detail, so anyone can check it.</p></div>
-          <div class="step"><h3>End-to-end encrypted messages</h3><p>Direct messages between members, encrypted on your phone. Only the two of you can read them. We can't.</p></div>
-          <div class="step"><h3>Zero-knowledge verification</h3><p>Prove where you work without your work email ever reaching us.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHAT WE DO ============ -->
-  <section class="band" id="what-we-do">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">What we do</span>
-        <h2>Learn from people across every field</h2>
-        <p>An engineer explains how her team ships with AI. A researcher shares where science funding is going. A product lead tells you how another company hires. On Glasnik, verified professionals share what they know about their companies, their work and where their field is heading.</p>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="Features">
-        <button class="tab" role="tab" aria-selected="true" aria-controls="f1" data-f="f1"><span class="n">01</span> Guilds</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f2" data-f="f2"><span class="n">02</span> Daily question</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f3" data-f="f3"><span class="n">03</span> Posts &amp; replies</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f5" data-f="f5"><span class="n">04</span> Posting anonymously</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="f4" data-f="f4"><span class="n">05</span> Privacy</button>
-      </div>
-
-      <div class="feature on" id="f1" role="tabpanel">
-        <div>
-          <div class="kicker">Communities</div>
-          <h3 class="f-title">Guilds</h3>
-          <p>Groups for a profession, an industry, a city or an event. Ask the questions you would not put in a chat your manager can read.</p>
-          <ul class="ticks">
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Join as many guilds as you like, or start your own.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Post to a guild, or to everyone on Glasnik.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Inside each guild you appear under a separate guild name.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Events get their own guild: organisers hand out a code to join.</li>
-          </ul>
-        </div>
-        <div class="shot"><img src="img/screens/4-guilds.jpg" width="660" height="1435" loading="lazy" alt="Guilds screen in the Glasnik app: the guilds you joined, by industry, role, topic and event"></div>
-      </div>
-
-      <div class="feature" id="f2" role="tabpanel">
-        <div>
-          <div class="kicker">Feeds</div>
-          <h3 class="f-title">For You, Trending and one question a day</h3>
-          <p>For You shows posts picked for you. Trending shows what people are talking about right now. And every day there is one question everyone can answer with a tap.</p>
-          <ul class="ticks">
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> For You and Trending feeds, and Explore by topic.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> See how everyone answered the moment you vote.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Save posts to read later.</li>
-          </ul>
-        </div>
-        <div class="shot"><img src="img/screens/1-home.jpg" width="660" height="1435" loading="lazy" alt="Home screen in the Glasnik app: the question of the day with poll results, then the For You feed"></div>
-      </div>
-
-      <div class="feature" id="f3" role="tabpanel">
-        <div>
-          <div class="kicker">Conversation</div>
-          <h3 class="f-title">Posts, polls and comments</h3>
-          <p>Write a post or run a poll under your username, with your job title beside it. Your company is never shown. For the touchy topics, post anonymously: then even your username is left off.</p>
-          <ul class="ticks">
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Text posts up to 750 characters, and polls.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Comments, likes and saved posts.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Drafts are checked for personal details before they go out.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Report and block from any post or comment.</li>
-          </ul>
-        </div>
-        <div class="shot"><img src="img/screens/3-conversation.jpg" width="660" height="1435" loading="lazy" alt="A post with its replies in the Glasnik app, answered anonymously"></div>
-      </div>
-
-      <div class="feature" id="f5" role="tabpanel">
-        <div>
-          <div class="kicker">Anonymous</div>
-          <h3 class="f-title">Posting anonymously</h3>
-          <p>Before every post or reply, choose how you appear: your username and job title, or anonymous with just your job title. Your company is never shown either way.</p>
-          <ul class="ticks">
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> No username, no avatar, no company.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Anonymous replies show as "Anonymous 1", "Anonymous 2", counted again under every post.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Only your phone can prove a post is yours, so only you can edit or delete it.</li>
-          </ul>
-        </div>
-        <div class="shot"><img src="img/screens/2-post.jpg" width="660" height="1435" loading="lazy" alt="Writing a new post in the Glasnik app, posting as anonymous with only the job title shown"></div>
-      </div>
-
-      <div class="feature" id="f4" role="tabpanel">
-        <div>
-          <div class="kicker">Your controls</div>
-          <h3 class="f-title">Privacy settings</h3>
-          <p>Start every post as anonymous if you like, and still choose each time. Notifications never show names or what anyone wrote.</p>
-          <ul class="ticks">
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Anonymous by default, or post by post.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Your name stays hidden on Home until you tap the eye.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> See and manage who you blocked.</li>
-            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg> Delete your account from Settings, any time.</li>
-          </ul>
-        </div>
-        <div class="shot"><img src="img/screens/6-safety.jpg" width="660" height="1435" loading="lazy" alt="Settings in the Glasnik app: start posts as anonymous, notifications without names, blocked members, delete account"></div>
-      </div>
-      <p class="example-note">Screenshots from the app. The posts and names in them are made up.</p>
-    </div>
-  </section>
-
-  <!-- ============ DOWNLOAD ============ -->
-  <section class="band" id="download">
-    <span id="beta"></span><!-- old links to #beta land here -->
-    <div class="wrap">
-      <div class="section-head center">
-        <span class="eyebrow"><span class="dot"></span>Download</span>
-        <h2>Get Glasnik</h2>
-        <p>Free on iPhone and Android in Bulgaria. Install it and confirm your work email once.</p>
-      </div>
-      <div class="beta">
-        <div class="card">
-          <div class="os"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg> iPhone</div>
-          <p>Glasnik for iPhone, free on the App Store. Requires iOS 16.4 or later.</p>
-          <div class="btns"><a class="btn" href="https://apps.apple.com/bg/app/glasnik/id6819084732">Download on the App Store</a></div>
-        </div>
-        <div class="card">
-          <div class="os"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg> Android</div>
-          <p>Glasnik for Android phones, free on Google Play.</p>
-          <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=bg.glasnik">Get it on Google Play</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ COMPANY ============ -->
-  <section class="band" id="company">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Company</span>
-        <h2>Who runs Glasnik</h2>
-        <p>Glasnik is developed and operated by <strong>ГЛАСНИК ООД (GLASNIK LTD OOD)</strong>, a limited liability company registered in the Republic of Bulgaria under the Bulgarian Commerce Act.</p>
-      </div>
-      <div class="founders">
-        <div class="founder"><span class="ph" aria-hidden="true">DM</span><div><div class="fn">Darshan Sankanahalli Manjunath</div><div class="fr">Co-founder and CEO</div></div></div>
-        <div class="founder"><span class="ph" aria-hidden="true">ZS</span><div><div class="fn">Zvezdelin Veselinov Stoyanov</div><div class="fr">Co-founder and CTO</div></div></div>
-      </div>
-      <dl class="facts">
-        <dt>Registered legal name</dt><dd>ГЛАСНИК ООД (GLASNIK LTD OOD)</dd>
-        <dt>Legal form</dt><dd>OOD — limited liability company, Republic of Bulgaria</dd>
-        <dt>Company number (EIK)</dt><dd>208861127</dd>
-        <dt>VAT number</dt><dd>BG208861127</dd>
-        <dt>Contact</dt><dd><a href="mailto:contact@glasnik.bg">contact@glasnik.bg</a></dd>
-        <dt>Website</dt><dd><a href="https://glasnik.bg">glasnik.bg</a></dd>
-      </dl>
-      <p><a href="company.html">More about the company →</a> &nbsp;·&nbsp; <a href="contact.html">Contact us →</a></p>
-    </div>
-  </section>
-
+<section class="blue on-blue get" id="download"><span id="beta"></span><div class="w"><h2><span class="s">It’s free.</span> <span class="s">For now.</span></h2><span class="qr"><svg viewBox="0 0 25 25" shape-rendering="crispEdges" role="img" aria-label="QR: glasnik.bg/get"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM14 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM24 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM0 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM0 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z" fill="#10192F"/></svg></span><p class="scanword">Scan to get the app</p><div class="stores"><a class="btn white" href="https://apps.apple.com/bg/app/glasnik/id6819084732"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>App Store</a><a class="btn white" href="https://play.google.com/store/apps/details?id=bg.glasnik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/></svg>Google Play</a></div></div></section>
 </main>
-
-<footer class="site">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <h4>ГЛАСНИК ООД (GLASNIK LTD OOD)</h4>
-        <p>Glasnik: the anonymous knowledge-sharing network for professionals in Bulgaria and the EU.</p>
-        <p>ЕИК / UIC 208861127 &middot; VAT BG208861127</p>
-        <p class="social">Follow Glasnik: <a href="https://www.facebook.com/glasnikapp" rel="me noopener">Facebook</a> &middot; <a href="https://www.instagram.com/glasnik.app/" rel="me noopener">Instagram</a> &middot; <a href="https://x.com/glasnik_app" rel="me noopener">X</a></p>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="company.html">About the company</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="support.html">Support</a></li>
-          <li><a href="employers.html">For employers</a></li>
-          <li><a href="delete-account.html">Delete your account</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="guidelines.html">Community Guidelines</a></li>
-          <li><a href="child-safety.html">Child Safety Standards</a></li>
-          <li><a href="cookies.html">Cookie Policy</a></li>
-          <li><a href="mailto:privacy@glasnik.bg">privacy@glasnik.bg</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="legal-line">
-      &copy; 2026 ГЛАСНИК ООД (GLASNIK LTD OOD). Registered in Sofia, Republic of Bulgaria. ЕИК 208861127.
-      Contact: <a href="mailto:contact@glasnik.bg">contact@glasnik.bg</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-// Top section: three slides (swipe, arrows, dots or the keyboard's arrow keys)
-(function () {
-  var track = document.querySelector('.hs-track');
-  if (!track) return;
-  var slides = track.children, dots = document.querySelectorAll('.hs-dot'), arrows = document.querySelectorAll('.hs-arrow');
-  function current() { return Math.round(track.scrollLeft / track.clientWidth); }
-  function go(i) { i = Math.max(0, Math.min(slides.length - 1, i)); track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }); }
-  function update() {
-    var i = current();
-    dots.forEach(function (d, k) { d.setAttribute('aria-current', String(k === i)); });
-    arrows[0].disabled = i === 0;
-    arrows[1].disabled = i === slides.length - 1;
-  }
-  dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); }); });
-  arrows.forEach(function (a) { a.addEventListener('click', function () { go(current() + Number(a.dataset.step)); }); });
-  track.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
-  });
-  var t = null;
-  track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, 60); });
-  window.addEventListener('resize', function () { go(current()); });
-  update();
-})();
-
-// Feature tabs ("What we do")
-document.querySelectorAll('.tab').forEach(function (tab) {
-  tab.addEventListener('click', function () {
-    document.querySelectorAll('.tab').forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
-    document.querySelectorAll('.feature').forEach(function (f) { f.classList.toggle('on', f.id === tab.dataset.f); });
-  });
-});
-
-</script>
+<footer class="foot" id="company"><div class="w"><div><b>ГЛАСНИК ООД (GLASNIK LTD OOD)</b><p>Made in Sofia by Darshan Sankanahalli Manjunath and Zvezdelin Veselinov Stoyanov.</p><p>ЕИК 208861127 · BG208861127 · <a href="mailto:contact@glasnik.bg">contact@glasnik.bg</a></p><p><a href="https://www.facebook.com/glasnikapp" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/glasnik.app/" rel="me noopener">Instagram</a> · <a href="https://x.com/glasnik_app" rel="me noopener">X</a></p></div><div><b>Company</b><ul><li><a href="company.html">About the company</a></li><li><a href="contact.html">Contact</a></li><li><a href="support.html">Support</a></li><li><a href="employers.html">For employers</a></li><li><a href="delete-account.html">Delete your account</a></li></ul></div><div><b>Legal</b><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="guidelines.html">Community Guidelines</a></li><li><a href="child-safety.html">Child Safety Standards</a></li><li><a href="cookies.html">Cookie Policy</a></li></ul></div><p class="small">The posts, names and companies in the pictures are made up. Salaries are our own estimates for Bulgaria.</p></div></footer>
+<script src="home.js?v=20261224a" defer></script>
 </body>
 </html>
